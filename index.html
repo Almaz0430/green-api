@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green API Integration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="connection-params">
+            <input type="text" id="idInstance" placeholder="idInstance" class="input-field">
+            <input type="text" id="apiTokenInstance" placeholder="ApiTokenInstance" class="input-field">
+        </div>
+
+        <div class="main-content">
+            <div class="actions-column">
+                <div class="action-group">
+                    <button id="getSettingsBtn" class="action-btn">getSettings</button>
+                    <button id="getStateInstanceBtn" class="action-btn">getStateInstance</button>
+                </div>
+
+                <div class="action-group form-group">
+                    <input type="text" id="chatIdMessage" placeholder="chatId" class="input-field">
+                    <textarea id="message" placeholder="message" class="input-field"></textarea>
+                    <button id="sendMessageBtn" class="action-btn">sendMessage</button>
+                </div>
+
+                <div class="action-group form-group">
+                    <input type="text" id="chatIdFile" placeholder="chatId" class="input-field">
+                    <input type="text" id="urlFile" placeholder="urlFile" class="input-field">
+                    <input type="text" id="fileName" placeholder="fileName" class="input-field">
+                    <button id="sendFileByUrlBtn" class="action-btn">sendFileByUrl</button>
+                </div>
+            </div>
+
+            <div class="response-column">
+                <label for="response">Answer:</label>
+                <textarea id="response" readonly></textarea>
+            </div>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
